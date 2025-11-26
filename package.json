@@ -1,0 +1,19 @@
+{
+  "name": "paddle-api-keepalive",
+  "version": "1.0.0",
+  "description": "Cron job to keep Render API awake by making periodic requests",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": ["cron", "render", "keepalive"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-cron": "^3.0.3",
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5"
+  }
+}
